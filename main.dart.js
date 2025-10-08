@@ -105366,7 +105366,7 @@ var $async$bJ=A.z(function(a4,a5){if(a4===1)return A.A(a5,r)
 while(true)switch(s){case 0:a2=J.aB(a3)
 if(a2.h(a3,"logotipoId")!=null)new A.mz().tW(a2.h(a3,"logotipoId"))
 p=A.b([],t.s)
-if(a2.h(a3,"imagensIds")!=null)for(o=J.br(a2.h(a3,"imagensIds"));o.D();)p.push("https://danielfilho.com/"+("imagens"+("/"+A.j(o.gS(o))+"/arquivo")))
+if(a2.h(a3,"imagensIds")!=null)for(o=J.br(a2.h(a3,"imagensIds"));o.D();)p.push("https://danielfilho.com/v1/"+("imagens"+("/"+A.j(o.gS(o))+"/arquivo")))
 n=J.e(a2.h(a3,"tipoDeTransporteId"),2)
 s=3
 return A.v(new A.Vd().f7(a2.h(a3,"meioDeTransporteId")),$async$bJ)
@@ -107579,7 +107579,7 @@ break
 case 1:return A.B(q,r)}})
 return A.C($async$fE,r)}}
 A.NL.prototype={
-ob(a){return"https://danielfilho.com/"+(this.eB()+a)},
+ob(a){return"https://danielfilho.com/v1/"+(this.eB()+a)},
 zm(){return this.ob("/")},
 v3(a){return this.ob("/")},
 eB(){throw A.h(A.ed("You must implement getNameEndpoint in the subclass"))},
@@ -107721,7 +107721,7 @@ v3(a){return this.rb("/"+a)}}
 A.mz.prototype={
 v3(a){return this.ob("/metadata")},
 eB(){return"imagens"},
-tW(a){return"https://danielfilho.com/"+("imagens"+("/"+A.j(a)+"/arquivo"))},
+tW(a){return"https://danielfilho.com/v1/"+("imagens"+("/"+A.j(a)+"/arquivo"))},
 qC(a){var s=0,r=A.D(t.N)
 var $async$qC=A.z(function(b,c){if(b===1)return A.A(c,r)
 while(true)switch(s){case 0:throw A.h(A.ed("M\xe9todo post n\xe3o implementado para ImagemRest"))
